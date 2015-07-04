@@ -1,6 +1,6 @@
 # ModPE Function List
 Berikut ini adalah list semua function ModPE yang di BlockLauncher 1.9.12
-## ModPE
+*ModPE*
 ModPE.langEdit(par1String, par2String);
 ModPE.leaveGame();
 ModPE.log(par1String);
@@ -22,7 +22,7 @@ ModPE.setTerrain(par1String);
 ModPE.showTipMessage(par1String);
 ModPE.takeScreenshot(par1String);
 
-### Level
+*Level*
 Level.addParticle(par1int, par2double, par3double, par4double, par5double, par6double, par7double, par8int);
 Level.destroyBlock(par1int, par2int, par3int, par4boolean);
 Level.dropItem(par1double, par2double, par3double, par4double, par5int, par6int, par7int);
@@ -56,7 +56,7 @@ Level.spawnChicken(par1double, par2double, par3double, par4String);
 Level.spawnCow(par1double, par2double, par3double, par4String);
 Level.spawnMob(par1double, par2double, par3double, par4int, par5String);
 
-#### Player
+*Player*
 Player.addItemCreativeInv(par1int, par2int, par3int);
 Player.addItemInventory(par1int, par2int, par3int);
 Player.clearInventorySlot(par1int);
@@ -85,7 +85,7 @@ Player.isPlayer(par1int);
 Player.setArmorSlot(par1int, par2int, par3int);
 Player.setHealth(par1int);
 
-##### Entity
+*Entity*
 Entity.getAll();
 Entity.getAnimalAge(par1int);
 Entity.getEntityTypeId(par1int);
@@ -122,7 +122,7 @@ Entity.setVelY(par1int, par2double);
 Entity.setVelZ(par1int, par2double);
 Entity.spawnMob(par1double, par2double, par3double, par4int, par5String);
 
-###### Item
+*Item*
 Item.addCraftRecipe(par1int, par2int, par3int, par4Scriptable);
 Item.addFurnaceRecipe(par1int, par2int, par3int);
 Item.addShapedRecipe(par1int, par2int, par3int, par4Scriptable, par5Scriptable);
@@ -130,7 +130,7 @@ Item.getName(par1int, par2int, par3boolean);
 Item.setCategory(par1int, par2int, par3int);
 Item.setMaxDamage(par1int, par2int);
 
-####### Block
+*Block*
 Block.defineBlock(par1int, par2String, par3Object, par4Object, par5Object, par6Object);
 Block.getRenderType(par1int);
 Block.setColor(par1int, par2Scriptable);
@@ -141,7 +141,7 @@ Block.setRenderLayer(par1int, par2int);
 Block.setRenderType(par1int, par2int);
 Block.setShape(par1int, par2double, par3double, par4double, par5double, par6double, par7double);
 
-######## Server
+*Server*
 Server.getAddress();
 Server.getAllPlayerNames();
 Server.getAllPlayers();
@@ -149,7 +149,7 @@ Server.getPort();
 Server.joinServer(par1String, par2int);
 Server.sendChat(par1String);
 
-######### Others
+*Others*
 addItemInventory(par1int, par2int, par3int);
 bl_setMobSkin(par1int, par2String);
 bl_spawnMob(par1double, par2double, par3double, par4int, par5String);
