@@ -1,7 +1,7 @@
 # ModPE Function List
 Berikut ini adalah list semua function ModPE yang di BlockLauncher 1.9.12
 ModPE
-== s
+=
 ModPE.langEdit(par1String, par2String);
 ModPE.leaveGame();
 ModPE.log(par1String);
@@ -22,6 +22,7 @@ ModPE.setItems(par1String);
 ModPE.setTerrain(par1String);
 ModPE.showTipMessage(par1String);
 ModPE.takeScreenshot(par1String);
+=
 *Level*
 Level.addParticle(par1int, par2double, par3double, par4double, par5double, par6double, par7double, par8int);
 Level.destroyBlock(par1int, par2int, par3int, par4boolean);
