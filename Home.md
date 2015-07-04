@@ -1,2 +1,11 @@
-# Welcome to ModPE Wiki !!
-Disini, kamu bisa mempelajari cara membuat mod MCPE dengan javascript (.js)
+# **Selamat Datang di ModPE-Wiki wiki!**
+
+**ModPE** adalah sebuah script yang mengubah cara jalanya atau fitur Minecraft PE,
+Membuat ModPE sangatlah mudah, tanpa menggunakan komputer pun bisa, tidak memerlukan Android NDK seperti native mod.
+Di Wiki ini, Kamu akan menemukan beberapa tutorial atau bahan yang bisa kamu pakai untuk membuat ModPE, mulai dari basic javascript, function dan hook.
+
+Untuk Sekarang, ModPE hanya tersedia pada versi MCPE 0.7.2 iOS, dan BlockLauncher 1.2.6 untuk Android.
+
+## **Dapatkan ModPE**
+[ModPE iOS](http://www.minecraftforum.net/topic/1919439-release-modpe-script-v05-alpha-new-update-with-installer/)
+[ModPE Android](http://www.minecraftforum.net/topic/1675581-blocklauncher-an-android-app-that-patches-minecraft-pe-without-reinstall/)
