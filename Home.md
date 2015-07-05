@@ -11,5 +11,5 @@ Untuk Sekarang, ModPE hanya tersedia pada versi MCPE 0.7.2 iOS, dan BlockLaunche
 [ModPE Android](http://www.minecraftforum.net/topic/1675581-blocklauncher-an-android-app-that-patches-minecraft-pe-without-reinstall/)<br><br>
 
 ### ModPE IDE
-Android : [ModPE IDE Pro](http://www.mediafire.com/download/mrtfohubxrat0fa/ModPE+IDE+Pro_4.6.75+Pro_130.apk)
+Android : [ModPE IDE Pro](http://www.mediafire.com/download/mrtfohubxrat0fa/ModPE+IDE+Pro_4.6.75+Pro_130.apk)<br>
 PC : [Sublime Text 2](http://www.sublimetext.com/)
