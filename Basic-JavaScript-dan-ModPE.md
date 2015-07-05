@@ -104,3 +104,59 @@ function entityAddedHook(e){//when an entity is added - the entity is represente
 ```
 ***
 ### Custom Function
+Sekarang, kamu mau membuat sesuatu yang panjang, jika ada jalan singkat, tentu kamu pilih jalan singkatkan? nah jalan singkat tersebut adalah Custom function. Sebagai Berikutlah contohnya : 
+```javascript
+function customFunc(a,b,c) {
+if(a == 1) {
+clientMessage("Message Pertama");
+}
+if(b == 2) {
+clientMessage("Message Ketiga");
+}
+if(c == 3) {
+clientMessage("Message Ketiga");
+}
+}
+// maka kita memanggilnya dengan
+customFunc(1,2,3);
+}
+```
+Keluarnya adalah pesan Message Pertama, Message Kedua, Message Ketiga, Kamu juga bisa membuat custom function sesuka hati kamu, tapi jangan sampai salah code aja :p.
+***
+## Lampiran
+### Strings
+String adalah KATA, artinya kata yang akan kamu output / keluarkan, coba kamu liat tadi clientMessage yang saya buat, ada clientMessage(kataKata); dan ada clientMessage("Message Pertama"); apa bedanya kedua itu? nah clientMessage(kataKata); itu kataKata telah di definisikan sebagai variable yang menyimpan kata "Selamat Datang Di Duniaku" maka tidak perlu diawali lagi dengan " dan juga tidak perlu diakhiri dengan ", sedangkan Message Pertama itu adalah Strings, nah itu kan ga ada kita definisikan dengan variable, maka diperlukan " dan diakhiri " juga, variable dan string bisa disatukan, sebagai berikut contohnya : 
+```javascript
+var money = 5;
+clientMessage("My money: " + money);
+```
+Keluarnya adalah "My Money: 5", karna kata money itu kita definisikan dengan variable,
+Jika kamu bingung pada money didalam sna, dan bertanya : kok bisa pakai "My money" ? bukanya money udah di definisikan sebagai variable? harusnya kan outputnya My 5, nah itu salah, money kita letakan dalam tipe String, atau lebih mudah biar kamu pahami, kan money itu berada didalam " dan diakhiri ", maka otomatis dia jdi string.
+
+### Arrays
+Array adalah grup data yang di grupkan dalam 1 variable, cara memanggil datanya adalah sesuai urutannya didalam sebuah variable, nah, di array ini , mulainya dari 0, bukan 1, integer ( angka ), String ( kata ) bisa disatukan dalam array ini, berbeda dengan Java yang hanya 1 golongan. Berikut Contoh Arrays : 
+```javascript
+var arrKata = ["Selamat ","Datang ","Di ", "Dunia ku !"];
+function newLevel() {
+clientMessage(arrKata[0] + arrKata[1] + arrKata[2] + arrKata[3]);
+}
+```
+Maka Keluaranya adalah Selamat Datang Di Dunia ku !, kenaoa mulai dari 0? karna array itu mualai dari 0, kalau kamu setnya dari 1, ntr keluar jdinya Data Di Dunia Ku ! + error :D.
+
+### Axis
+Arti mudahnya adalah arah, misalnya selatan utara barat timur, ada X - axis, ada Z - Axis, ada Y - Axis, nah X itu untuk ke kiri dan kanan, Z itu kedepan dan kebelakang, Y itu keatas dan kebawah.<br>
+![](https://github.com/pemapmodder/Miniscripts-bin/raw/master/Axes.png)<br>
+Y axis simplenya, kamu turun kebawah atau gali kebawah, maka itu disebut -Y, kalau kamu terbang meninggi, maka +Y.
+
+### Yaw dan Pitch
+Jadi, jika kamu ingin mendapaatkan block player setelah berjalan di hadapan wajahnya atau 5 meter block ,akmu bisa memakai geometry,
+```javascript
+//Dari 500ISE Fly on Mobs .js
+var blocks=5;
+var x=Player.getX();
+var z=Player.getZ();
+var yaw=Player.getYaw();
+var deltaX=Math.sin(yaw)*blocks;
+var deltaZ=Math.cos(yaw)*blocks;
+var block=getTile(Math.round(x+deltaX),Math.round(Player.getY()),Math.round(z+deltaZ))); Math.cos(Player.getPitch());
+```
