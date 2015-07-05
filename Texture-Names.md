@@ -4,6 +4,9 @@ List MCPE Texture names on 0.11.0
 <td>
 Blocks
 </td>
+<td>
+Image
+</td>
 </tr>
 <tr>
 <td>
