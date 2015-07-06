@@ -1,18 +1,46 @@
 # ModPE Function List
-Berikut ini adalah list semua function ModPE yang di BlockLauncher 1.9.12
 ***
-**ModPE**
-***
-* ModPE.langEdit(par1String, par2String);
-* ModPE.leaveGame();
-* ModPE.log(par1String);
-* ModPE.overrideTexture(par1String, par2String);
-* ModPE.readData(par1String);
-* ModPE.removeData(par1String);
-* ModPE.resetFov();
-* ModPE.resetImages();
-* ModPE.saveData(par1String, par2String);
-* ModPE.selectLevel(par1String, par2String, par3String, par4int);
+###ModPE
+`ModPE.langEdit(namaLang, namaItem)`<br>
+Mengedit Nama sebuah item<br>
+Contoh : <br>
+`ModPE.langEdit("item.potato.name","Kentang");`<br>
+Nama Lang bisa ditemukan di dalam apk mcpe, lang_en.blabla kalau ga salah itu nama filenya<br><br>
+
+`ModPE.leaveGame()`<br>
+Force / memaksa player keluar dari world.<br><br>
+
+`ModPE.log(message)`<br>
+Mengirim log / message ke client game, tetapi tidak di output seperti clientMessage, peggunaan tidak diketahui<br><br>
+
+`ModPE.overrideTexture(folderTexture, urlTexture)`<br>
+Mendownload texture, atau istilahnya memakai mod yg memerlukan texture tanpa memasang texture, texturenya otomatis dari mod.<br>
+Contoh : <br>
+`ModPE.overrideTexture("images/mob/babycreeper.png","https://dl.dropboxusercontent.com/s/uvwjqtxjflyp7s7/babycreeper.png?dl=0")`
+
+`ModPE.readData(key)`<br>
+Membaca bekas savean ModPE.saveData, parameter key adalah key yang kamu st di ModPE.saveData.<br>
+Contoh : <br>
+```javascript
+var exp = 0;
+ModPE.saveData("jumlahExp",exp); // nama data, variable exp
+ModPE.readData("jumlahExp");
+```
+
+`ModPE.removeData(key)`<br>
+Meremove Data yang sudah disave oleh ModPE.saveData(key);<br><br>
+
+`ModPE.resetFov()`<br>
+Mereset fov yang sudah di set menjadi fov awal atau default, FOV = zoom in, pembesaran.<br><br>
+
+`ModPE.resetImages()`<br>
+Tidak Diketahui Cara Penggunaanya dan Apa Gunanya<br><br>
+
+`ModPE.saveData(key, varOrDataName)`<br>
+Mengesave var atau data, contoh ada di atas bagian ModPE.readData(key).<br><br>
+
+`ModPE.selectLevel(namaWorld)`
+
 * ModPE.setCamera(par1int);
 * ModPE.setFoodItem(par1int, par2String, par3int, par4int, par5String, par6int);
 * ModPE.setFov(par1double);
