@@ -138,4 +138,32 @@ righness will used )
 - `R.playerEnt();`
 - get the player ent
 
-### 
+### mobsX mobsY mobsZ
+- `R.mobsX(ent); R.mobsY(ent); R.mobsZ(ent);`
+- Get entity specific coordinate
+
+### setPost
+- `R.setPost(ent,x,y,z);`
+- Set some entity coordinate or position, leave entity 0/undefined/null for player ent.
+
+### isNull
+- `R.isNull(var)`
+- Get if the return are 0/undefined/null.
+
+### musicPlay
+- `R.musicPlay(musicFolder, musicFile, loop);
+- Don't leave any argument blank, loop are replay, if set true then the song will replay., musicFolder are the music folder, musicFile are the music file name, example `R.music("music/","calm_3.mp3",false);` this will not replay tge song and will play calm_3.mp3 in music folder.
+
+### musicStop
+- `R.musicStop()`
+- Stop the played music.
+
+### chat
+- `R.chat(prefix,str);`
+- leave prefix 0/undefined/null to set no prefix, prefix are without [], if you type "asd" its will be asd, not [asd]
+- str are the message
+
+### spawnMob
+- `R.spawnMob(ent,x,y,z,skin)`
+- if x,y,z are 0/undefined/null that mean in player coordinate, skin should be use .png "skeleton.png"
+
