@@ -162,8 +162,16 @@ righness will used )
 - `R.chat(prefix,str);`
 - leave prefix 0/undefined/null to set no prefix, prefix are without [], if you type "asd" its will be asd, not [asd]
 - str are the message
-
+ 
 ### spawnMob
 - `R.spawnMob(ent,x,y,z,skin)`
 - if x,y,z are 0/undefined/null that mean in player coordinate, skin should be use .png "skeleton.png"
+
+### newSword
+- `R.newSword(id,texture,data/materialsourceid,name,damage,uses/how much time use ( durability);`
+- Don't leave any parameter - args blank
+
+### mainattackhook
+- `mainattackhook(a,v)`
+- Don't use R., attackHook are moved to mainattackhook, mainattackhook are work likes attackHook.
 
